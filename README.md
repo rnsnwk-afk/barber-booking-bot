@@ -88,3 +88,7 @@ bot/
   texts.py, keyboards.py, ui.py  HTML-тексты, кнопки, премиум-эмодзи
   seed.py              демо-салон
 ```
+
+---
+
+<p align="center">Автор: <b>severom</b> · нужен похожий бот? Пишите в Telegram <a href="https://t.me/cunemu"><b>@cunemu</b></a></p>
